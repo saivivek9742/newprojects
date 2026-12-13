@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:#faf7f2;color:#222}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:#222;color:#fff}
+nav,section{padding:16px 24px}
+button{border:0;border-radius:6px;padding:8px 14px;background:#222;color:#fff;cursor:pointer;margin-right:6px}
+button.active{background:#b5523b}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;padding:0 24px}
+article{background:#fff;border-radius:10px;padding:16px;text-align:center}
+.icon{font-size:64px}

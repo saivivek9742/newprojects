@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movie Recommender</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Movie Recommender</h1>
+<form>
+  <select name="title">{% for t in titles %}<option {% if t == selected %}selected{% endif %}>{{ t }}</option>{% endfor %}</select>
+  <button>Recommend</button>
+</form>
+<ul>{% for r in results %}<li>{{ r }}</li>{% endfor %}</ul>
+</body>
+</html>
